@@ -1,0 +1,30 @@
+LIVETAPAI - COMO GERAR E INSTALAR O APK
+
+IMPORTANTE
+Este pacote contem o codigo-fonte Android. O APK ainda precisa ser compilado.
+O ambiente de preparacao nao possui JDK/Android SDK configurados, e o ZIP original
+nao inclui gradlew.bat nem gradle-wrapper.jar.
+
+GERAR PELA NUVEM (GRATUITO)
+1. Crie um repositorio no GitHub.
+2. Envie o conteudo desta pasta LiveTapAI para o repositorio.
+3. Abra a aba Actions e habilite GitHub Actions, se solicitado.
+4. Selecione "Gerar APK LiveTapAI" e clique em "Run workflow".
+   Um envio para main/master tambem inicia a compilacao.
+5. Quando terminar com sucesso, abra a execucao e baixe o artefato
+   "LiveTapAI-APK" na secao Artifacts.
+6. Extraia o ZIP baixado. Dentro dele estara LiveTapAI.apk.
+7. Envie LiveTapAI.apk para o celular Android e abra o arquivo.
+8. Se solicitado, permita instalar apps desconhecidos para o app usado para abrir o APK.
+
+GERAR PELO ANDROID STUDIO
+1. Instale Android Studio e JDK 17.
+2. Abra esta pasta no Android Studio.
+3. Aguarde o Gradle Sync e aceite os componentes Android solicitados.
+4. Use Build > Build APK(s).
+5. O APK sera criado em app\build\outputs\apk\debug\app-debug.apk.
+
+OBSERVACOES
+- O APK debug e para testes/uso pessoal, nao e uma versao pronta para Play Store.
+- O projeto descreve temporizador e janela flutuante; nao implementa curtidas automaticas.
+- Se a compilacao falhar, envie o log completo do GitHub Actions ou Android Studio.
